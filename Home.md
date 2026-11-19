@@ -1,5 +1,3 @@
-## AI Media Image
-
 Generate an image from a text prompt and save it directly in Backdrop’s file library. Choose the shape and model before generating.
 
 ## Requirements
